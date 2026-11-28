@@ -2,8 +2,6 @@ payload:
   - DOMAIN,my5353.com
   - DOMAIN,d2jc41c1shgcol.cloudfront.net
   - DOMAIN,backup.760515.xyz
-  - DOMAIN-SUFFIX,skygo.mn
-  - DOMAIN,cdn4.skygo.mn
   - DOMAIN,cineverse.g-mana.live
   - DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
   - DOMAIN-SUFFIX,msftncsi.com,DIRECT
