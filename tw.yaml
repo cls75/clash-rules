@@ -46,6 +46,16 @@ payload:
   - DOMAIN-SUFFIX,infini.money
   - DOMAIN,www.caonizuzong.cc.cd
   - DOMAIN,live.yiwo.uk
+  - DOMAIN-SUFFIX,gooodies.bid
+  - DOMAIN-SUFFIX,ptsplus.tv
+  - DOMAIN-SUFFIX,eltaott.tv
+  - DOMAIN-SUFFIX,hop.com.tw
+  - DOMAIN,ofissaifreepc.akamaized.net
+  - DOMAIN,kbro-cds.akamaized.net
+  - DOMAIN,live-1-twm.akamaized.net
+  - DOMAIN,tv.fltvshow.com.tw
+  - DOMAIN,www.dalitv.com.tw
+  - DOMAIN,5cac63a7bf69d.streamlock.net
   - IP-CIDR,123.51.231.132/32
   - IP-CIDR,125.227.0.0/16
   - IP-CIDR,60.250.121.103/32
