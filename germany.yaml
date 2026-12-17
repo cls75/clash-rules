@@ -1,6 +1,7 @@
 payload:
   - DOMAIN-SUFFIX,vfsmartcdn.gb.vodafone.es
   - DOMAIN-SUFFIX,svc45.main.sl.t-online.de
+  - DOMAIN,lineartv-cdn.t-mobile.pl
   - DOMAIN-SUFFIX,prod.cdn.dmdsdp.com
   - DOMAIN-SUFFIX,rr.cdn.vodafone.pt
   - DOMAIN-SUFFIX,at-live-1.tentcdn.eu
