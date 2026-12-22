@@ -1,0 +1,10 @@
+payload:
+  - IP-CIDR,124.222.153.240/32
+  - DOMAIN,koreatv.dothome.co.kr
+  - DOMAIN,tistory1.daumcdn.net
+  - DOMAIN,srs.iyb983.cn
+  - DOMAIN,mgugaklive.nowcdn.co.kr
+  - DOMAIN,news24.gscdn.kbs.co.kr
+  - DOMAIN,tvlive.sbs.co.kr
+  - DOMAIN,ebsonair.ebs.co.kr
+  - DOMAIN,stream.intchoson.com

@@ -41,3 +41,15 @@ payload:
   - IP-CIDR,222.85.198.92/32
   - IP-CIDR,89.187.179.148/32
   - IP-CIDR,46.38.157.60/32
+  - DOMAIN,n-2-1.eu.cdn-redge.media
+  - DOMAIN-SUFFIX,antik.sk
+  - IP-CIDR,88.212.15.19/32
+  - DOMAIN,cronos.mangora1.cfd
+  - DOMAIN,stream.ostv.sk
+  - DOMAIN,live-fi.tvkaista.net
+  - DOMAIN,ac-014.live.p7s1video.net
+  - DOMAIN,wbd-reverseproxy.zappr.stream
+  - DOMAIN,live03p-col.msf.cdn.mediaset.net
+  - DOMAIN-SUFFIX,zapitv.com
+  - DOMAIN,vfccastcdn.gb.vodafone.es
+  - DOMAIN,live.escplus.es
